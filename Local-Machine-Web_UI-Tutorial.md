@@ -40,7 +40,7 @@ python web_ui.py
 
 You can now checkout the drone's view at `localhost:5001`
 
-To test without the object_detection, navigate to `/root/mount/gibson/ray-gobson/train/` and
+To test without the object_detection, navigate to `/root/mount/gibson/ray-gibson/train/` and
 ```
 python drone-test.py
 ```
