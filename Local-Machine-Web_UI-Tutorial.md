@@ -33,6 +33,7 @@ python drone-obj.py
 ```
 
 `ctrl + b` then `c` to create a new `tmux` window
+navigate to `/root/mount/gibson/gibson/utils/` and
 ```
 python web_ui.py
 ```
